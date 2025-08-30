@@ -1,0 +1,49 @@
+/* src/index.css */
+
+@import "tailwindcss";
+
+@theme {
+  --color-accent-green: #4caf50;
+  --color-accent-orange: #ff9800;
+  --color-blue-sky-50: #e0f2f7;
+  --color-blue-sky-100: #b2ebf2;
+  --color-blue-sky-200: #80deea;
+  --color-blue-sky-300: #4dd0e1;
+  --color-blue-sky-400: #26c6da;
+  --color-blue-sky-500: #00bcd4;
+  --color-blue-sky-600: #00acc1;
+  --color-blue-sky-700: #0097a7;
+  --color-blue-sky-800: #00838f;
+  --color-blue-sky-900: #006064;
+
+  --font-sans: "Inter", sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(
+    -45deg,
+    var(--color-blue-sky-50),
+    var(--color-blue-sky-100),
+    var(--color-blue-sky-200),
+    var(--color-yellow-100),
+    /* Using Tailwind's default yellow-100 */ var(--color-blue-sky-100)
+  );
+  background-size: 400% 400%;
+  animation: gradientAnimation 15s ease infinite;
+  min-height: 100vh;
+}
+
+@keyframes gradientAnimation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
